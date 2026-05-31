@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Community Event Portal</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Internal CSS Example -->
+    <style>
+        body {
+            background-color: #f4f4f4;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="mainHeader">
+        <h1 style="color:red;">Local Community Event Portal</h1>
+        <p>Connecting Residents with Community Events</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#register">Register</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="help.html" target="_blank">Help</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Welcome Banner -->
+        <section id="home">
+            <div id="welcomeBanner" class="eventCard">
+                <h2>Welcome Resident</h2>
+                <p class="description">
+                    Join exciting community programs and activities.
+                    <span style="color:red;font-weight:bold;">
+                        Limited Time Offer!
+                    </span>
+                </p>
+            </div>
+        </section>
+
+        <!-- Filter Section -->
+        <section>
+            <h2>Search Events</h2>
+
+            <input type="text"
+                   id="searchBox"
+                   placeholder="Search Event Name">
+
+            <select id="categoryFilter">
+                <option value="Music">Music</option>
+                <option value="Education">Education</option>
+                <option value="Sports">Sports</option>
+            </select>
+        </section>
+
+        <!-- Event Container -->
+        <section id="events">
+            <h2>Upcoming Events</h2>
+
+            <div id="loading" style="display:none;">
+                Loading Events...
+            </div>
+
+            <div id="eventContainer" class="eventsContainer"></div>
+        </section>
+
+        <!-- Image Gallery -->
+        <section>
+            <h2>Community Gallery</h2>
+
+            <table>
+                <tr>
+                    <td>
+                        <img src="event1.jpg"
+                             alt="Sports Event"
+                             title="Sports Event">
+                        <p>Sports Day</p>
+                    </td>
+
+                    <td>
+                        <img src="event2.jpg"
+                             alt="Music Event"
+                             title="Music Event">
+                        <p>Music Festival</p>
+                    </td>
+
+                    <td>
+                        <img src="event3.jpg"
+                             alt="Workshop"
+                             title="Workshop">
+                        <p>Workshop</p>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <img src="event4.jpg"
+                             alt="Health Camp"
+                             title="Health Camp">
+                        <p>Health Camp</p>
+                    </td>
+
+                    <td>
+                        <img src="event5.jpg"
+                             alt="Food Fair"
+                             title="Food Fair">
+                        <p>Food Fair</p>
+                    </td>
+
+                    <td>
+                        <img src="event6.jpg"
+                             alt="Art Show"
+                             title="Art Show">
+                        <p>Art Show</p>
+                    </td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Registration Form -->
+        <section id="register">
+            <h2>Event Registration</h2>
+
+            <form name="registrationForm"
+                  onsubmit="validateForm(event)">
+
+                <input type="text"
+                       name="name"
+                       placeholder="Enter Name">
+
+                <input type="email"
+                       name="email"
+                       placeholder="Enter Email">
+
+                <select name="event">
+                    <option>Music Fest</option>
+                    <option>Workshop</option>
+                    <option>Sports Meet</option>
+                </select>
+
+                <button type="submit"
+                        id="registerBtn"
+                        class="cta-button">
+                    Register
+                </button>
+
+                <div id="formErrors"></div>
+            </form>
+        </section>
+
+        <!-- Multi Column News -->
+        <section>
+            <h2>Community Bulletin</h2>
+
+            <div class="newsArticle">
+                The city council has announced several new
+                community initiatives including health camps,
+                sports tournaments, environmental awareness
+                programs, and cultural events. Citizens are
+                encouraged to participate actively and help
+                strengthen the local community.
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Email: communityportal@gmail.com</p>
+            <p>Phone: +91 9876543210</p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Local Community Event Portal</p>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="main.js"></script>
+
+</body>
+
+</html>
+
